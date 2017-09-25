@@ -17,11 +17,11 @@ General Management
 
    As noted before, general management is not a clearly defined team of people, but rather a collection of people with very specific roles, primarily for facilitating communication between the other 3 teams.  There are three roles, each of which will be discussed separately.
 
-Architect
+Architect:
     The role of architect is primarily to ensure that all design decisions are being properly implemented throughout the three teams.  The architect has direct lines of communications with each of the three team leads, the project manager, and the database architect.  The architect also has the final word for all design decisions.
 
-Database Architect
+Database Architect:
    The database architect is, under our current infrastructure, over the backend of our project.  This person communicates directly with the architect in order to reflect any design changes in the front end into the back end.  
 
-Project Manager
+Project Manager:
    Our project manager has direct communication with both of the QA leads (on each of the student side and instructor side teams) and with the architect.  The project manager is responsible for ensuring that the project finishes on time, under budget (not a problem as we are all unpaid interns) with a functional product.  The project manager communicates frequently with the architect to determine what features are viable within the time frame, and with the QA leads to understand the current state of the project.
