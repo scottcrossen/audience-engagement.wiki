@@ -1,7 +1,4 @@
 ![](https://students.cs.byu.edu/~wiseman5/OrganizationChart.png)
-
-
-
    The above diagram illustrates the relative responsibilities, team organization, and flow of communication for the Audience Engagement App project.  
 
    The organization is broken into 4 major divisions: Student Side client team, Instructor Side client team, UX/UI team, and general management.  While the first three division are very set and defined into teams, the fourth division, general management, is more of a loose collection of individuals in specific roles.  This will be discussed later in greater depth, as each of these four divisions will be considered separately.
