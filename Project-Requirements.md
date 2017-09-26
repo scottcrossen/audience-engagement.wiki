@@ -53,7 +53,7 @@ The following are features we plan on adding after completing our MVP. Priority 
 * Share device mode
 * Native Mobile app (Android, IOS)
 
-### Student
+### Participant
 * Log-in/verify individual
 * Single sign on
 * Save presentations
