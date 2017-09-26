@@ -2,6 +2,7 @@ Welcome to the AudienceEngagement wiki!
 
 ## Deliverables
 1. [[Organization Chart]]
+2. [[Project Requirements]]
 
 ## Team Members
 * Kathryn Rasmussen
