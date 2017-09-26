@@ -35,15 +35,14 @@ The following are features we plan on adding after completing our MVP. Priority 
 
 ### Presenter Features
 * Data persistence
-* Back button
 * Whitelist / mass registration
 * Location requirement
 * Export responses
-* Mood
+* Mood Responses
 * Themes (like default/church/custom)
 * Single sign on
-* Ability to close Qs
-* Timer to close Q
+* Ability to close questions
+* Timer to close questions
 * Streaming + interactivity
 * Customize feedback
 * Analyze data better
