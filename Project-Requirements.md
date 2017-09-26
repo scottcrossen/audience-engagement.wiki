@@ -1,7 +1,7 @@
 
 ## Product Summary
 
-The purpose of project Audience Engagement is to create a more engaging experience and inexpensive solution for both teachers and presenters to use during their classes and presentations to engage their target audience, and receive real time feedback. 
+The purpose of project Audience Engagement is to create a more engaging experience and inexpensive solution for both teachers and presenters to use during their classes and presentations to engage their target audience, as well as recieve real time feedback. 
 
 Our solutions will have two primary user groups: presenters, and participants.
 
