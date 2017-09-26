@@ -8,7 +8,7 @@ Our solutions will have two primary user groups: presenters, and participants.
 
 ## Minimal Viable Product
 
-Since most software projects run into the problem of having planned too many planned features, we are taking a forward thinking of approach of building a minimal viable product with the most basic features, and then adding several external features afterward.
+Since most software projects run into the problem of having planned too many planned features, and many of our teammates are new to the technologies we will be using, we are taking a forward thinking of approach of building a minimal viable product with the most basic feature set, and then adding several additional features afterward.
 
 Our MVP will include the following:
 
