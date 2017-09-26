@@ -15,14 +15,14 @@ Our MVP will include the following:
 ### Presenter Features
 * Create a course, lesson, and save questions.
 * Questions
-* * Multiple Choice
-* * True/False
-* * Free Response
+  * Multiple Choice
+  * True/False
+  * Free Response
 * Start session with group ID displayed
 * Start lesson
-* * Display question
-* * Collect Results
-* * Display Results
+  * Display question
+  * Collect Results
+  * Display Results
 
 ### Participant Features
 * Enter a group session
