@@ -4,6 +4,7 @@ Welcome to the AudienceEngagement wiki!
 1. [[Organization Chart]]
 2. [[Project Requirements]]
 3. [[PERT and Gantt Charts]]
+4. [[Architecture Overview]] 
 
 ## Team Members
 * Kathryn Rasmussen
